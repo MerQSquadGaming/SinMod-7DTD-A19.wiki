@@ -1,4 +1,4 @@
-<center><a href=""><img src="https://i.imgur.com/dhz5fKu.png" title="MerQ Squad" alt="SinMod"></a>
+<center><a href=""><img src="https://i.imgur.com/dhz5fKu.png" title="MerQ Squad" alt="SinMod" width="256"></a>
 <h1>SinMod a 7 Day to Die server mod</h1></center>
 
 
